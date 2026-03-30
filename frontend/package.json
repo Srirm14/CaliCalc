@@ -17,6 +17,8 @@
     "build:all": "eas build --platform all --profile preview",
     "build:android:prod": "eas build --platform android --profile production",
     "build:ios:prod": "eas build --platform ios --profile production",
+    "build:appetize:android": "eas build --platform android --profile preview",
+    "build:appetize:ios": "eas build --platform ios --profile ios-simulator",
     "build:android:local": "npm run prebuild && cd android && ./gradlew assembleRelease",
     "build:android:local:debug": "npm run prebuild && cd android && ./gradlew assembleDebug",
     "build:ios:local": "npm run prebuild && cd ios && xcodebuild -workspace CaliCalc.xcworkspace -scheme CaliCalc -configuration Release -archivePath build/CaliCalc.xcarchive archive && xcodebuild -exportArchive -archivePath build/CaliCalc.xcarchive -exportPath build -exportOptionsPlist ExportOptions.plist"
