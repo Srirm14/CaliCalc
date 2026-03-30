@@ -2,6 +2,7 @@
   "expo": {
     "name": "CaliCalc",
     "slug": "calicalc",
+    "owner": "sriramleo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -55,7 +56,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "258a73fa-8012-4ad8-ac72-3967ad72b8c5"
+        "projectId": "1c89045c-234d-4f8f-bd30-f51b7028c2f9"
       }
     }
   }
