@@ -1,8 +1,10 @@
 {
-  "name": "RepX",
+  "name": "calicalc",
   "version": "1.0.0",
-  "main": "expo-router/entry",
+  "main": "index.js",
   "scripts": {
+    "dev": "expo start",
+    "expo": "expo start",
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
@@ -16,7 +18,7 @@
     "build:ios:prod": "eas build --platform ios --profile production",
     "build:android:local": "npm run prebuild && cd android && ./gradlew assembleRelease",
     "build:android:local:debug": "npm run prebuild && cd android && ./gradlew assembleDebug",
-    "build:ios:local": "npm run prebuild && cd ios && xcodebuild -workspace RepX.xcworkspace -scheme RepX -configuration Release -archivePath build/RepX.xcarchive archive && xcodebuild -exportArchive -archivePath build/RepX.xcarchive -exportPath build -exportOptionsPlist ExportOptions.plist"
+    "build:ios:local": "npm run prebuild && cd ios && xcodebuild -workspace CaliCalc.xcworkspace -scheme CaliCalc -configuration Release -archivePath build/CaliCalc.xcarchive archive && xcodebuild -exportArchive -archivePath build/CaliCalc.xcarchive -exportPath build -exportOptionsPlist ExportOptions.plist"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
@@ -36,6 +38,8 @@
     "expo-sharing": "~14.0.8",
     "expo-splash-screen": "~31.0.13",
     "expo-status-bar": "~3.0.9",
+    "fast-text-encoding": "^1.0.6",
+    "msw": "^2.12.14",
     "nativewind": "^4.0.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
@@ -44,6 +48,7 @@
     "react-native-reanimated": "~4.1.1",
     "react-native-safe-area-context": "~5.6.0",
     "react-native-screens": "~4.16.0",
+    "react-native-url-polyfill": "^3.0.0",
     "react-native-web": "^0.21.0",
     "react-native-worklets": "0.5.1",
     "react-native-worklets-core": "^1.6.2",

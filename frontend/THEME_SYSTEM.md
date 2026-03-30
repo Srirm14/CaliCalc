@@ -1,8 +1,8 @@
-# RepX Unified Theme System
+# CaliCalc Unified Theme System
 
 ## Overview
 
-The RepX app uses a **dual-tone theme system**:
+The CaliCalc app uses a **dual-tone theme system**:
 - **Primary Blue** (#4A90E2): Global app color for navigation, CTAs, and main actions
 - **Tournament Accent**: Dynamic color per tournament for contextual identity
 
@@ -149,11 +149,11 @@ Forms that use accent:
 
 ## Files Modified
 
-1. `RepX/hooks/useTournamentTheme.ts` - Centralized theme hook
-2. `RepX/utils/tournamentAccent.ts` - Accent color generator
-3. `RepX/app/(tabs)/tournaments/[id]/index.tsx` - Tournament detail
-4. `RepX/app/(tabs)/tournaments/[id]/events/[eventId].tsx` - Event detail
-5. `RepX/app/(tabs)/tournaments/[id]/participants/create.tsx` - Add participant form
-6. `RepX/app/(tabs)/tournaments/[id]/events/create.tsx` - Create event form
-7. `RepX/components/ui/TabSwitch.tsx` - Tab component with accent support
+1. `CaliCalc/hooks/useTournamentTheme.ts` - Centralized theme hook
+2. `CaliCalc/utils/tournamentAccent.ts` - Accent color generator
+3. `CaliCalc/app/(tabs)/tournaments/[id]/index.tsx` - Tournament detail
+4. `CaliCalc/app/(tabs)/tournaments/[id]/events/[eventId].tsx` - Event detail
+5. `CaliCalc/app/(tabs)/tournaments/[id]/participants/create.tsx` - Add participant form
+6. `CaliCalc/app/(tabs)/tournaments/[id]/events/create.tsx` - Create event form
+7. `CaliCalc/components/ui/TabSwitch.tsx` - Tab component with accent support
 

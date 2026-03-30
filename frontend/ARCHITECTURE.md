@@ -1,4 +1,4 @@
-# RepX - Complete Architecture Documentation
+# CaliCalc - Complete Architecture Documentation
 
 ## 📋 Table of Contents
 1. [Project Overview](#project-overview)
@@ -20,7 +20,7 @@
 
 ## Project Overview
 
-**RepX** is a modern fitness competition management mobile application built with React Native and Expo. The app enables event organizers to manage fitness/calisthenics competitions, track participants, record metrics, and maintain leaderboards.
+**CaliCalc** is a modern fitness competition management mobile application built with React Native and Expo. The app enables event organizers to manage fitness/calisthenics competitions, track participants, record metrics, and maintain leaderboards.
 
 ### Key Features
 - **Event Management**: Create and manage fitness competitions with multiple divisions
@@ -185,7 +185,7 @@ The app follows a **Feature-Based Architecture** with clear separation of concer
 ## File Structure
 
 ```
-RepX/
+CaliCalc/
 │
 ├── app/                              # Expo Router Pages (File-Based Routing)
 │   ├── _layout.tsx                   # Root layout (theme, fonts, splash)
@@ -1008,6 +1008,6 @@ fontFamily: getFontFamily('semibold')
 
 **Document Version**: 1.0.0  
 **Last Updated**: 2025-01-12  
-**Maintained By**: RepX Development Team
+**Maintained By**: CaliCalc Development Team
 
 

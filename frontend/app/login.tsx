@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert, KeyboardAvoidingView, Platform } from 'react-native';
+import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert, KeyboardAvoidingView, Platform, Image } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
@@ -73,15 +73,21 @@ export default function LoginScreen() {
       marginBottom: 48,
     },
     logoIcon: {
-      width: 80,
-      height: 80,
-      borderRadius: 20,
-      backgroundColor: colors['bg-primary'] + '30',
+      width: 88,
+      height: 88,
+      borderRadius: 22,
+      backgroundColor: colors['bg-primary'] + '18',
       alignItems: 'center',
       justifyContent: 'center',
       marginBottom: 16,
       borderWidth: 2,
       borderColor: colors['bg-primary'],
+      overflow: 'hidden',
+    },
+    logoImage: {
+      width: 76,
+      height: 76,
+      borderRadius: 18,
     },
     title: {
       fontSize: 32,
@@ -148,10 +154,15 @@ export default function LoginScreen() {
           {/* Logo */}
           <View style={styles.logoContainer}>
             <View style={styles.logoIcon}>
-              <Ionicons name="trophy" size={40} color={colors['bg-primary']} />
+              <Image
+                source={require('../assets/images/icon.png')}
+                style={styles.logoImage}
+                resizeMode="cover"
+                accessibilityLabel="CaliCalc app icon"
+              />
             </View>
-            <Text style={styles.title}>RepX</Text>
-            <Text style={styles.subtitle}>Fitness Competition Management</Text>
+            <Text style={styles.title}>CaliCalc</Text>
+            <Text style={styles.subtitle}>Calisthenics competition scoring</Text>
           </View>
 
           {/* Login Form */}

@@ -1,6 +1,6 @@
 # Build Guide: Creating APK and IPA Files
 
-This guide will help you build native Android APK and iOS IPA files for the RepX app using Expo Application Services (EAS Build).
+This guide will help you build native Android APK and iOS IPA files for the CaliCalc app using Expo Application Services (EAS Build).
 
 ## Prerequisites
 
@@ -224,7 +224,7 @@ cd android
 ```bash
 npx expo prebuild
 cd ios
-xcodebuild -workspace RepX.xcworkspace -scheme RepX -configuration Release
+xcodebuild -workspace CaliCalc.xcworkspace -scheme CaliCalc -configuration Release
 ```
 
 **Note**: Local builds are more complex and require full native development setup.

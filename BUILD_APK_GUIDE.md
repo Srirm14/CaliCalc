@@ -1,4 +1,4 @@
-# Guide: Building RepX as Chrome APK (PWA/TWA)
+# Guide: Building CaliCalc as Chrome APK (PWA/TWA)
 
 This guide will help you bundle your frontend as a Chrome APK that can be installed on Android phones. Since the backend is Python-based, it cannot run directly in the browser, so we'll provide options for handling the backend.
 
@@ -44,9 +44,9 @@ bubblewrap init --manifest=./twa-manifest.json
 ```
 
 Follow the prompts:
-- Package name: `com.repx.app` (or your preferred package name)
-- App name: `RepX`
-- Launcher name: `RepX`
+- Package name: `com.calicalc.app` (or your preferred package name)
+- App name: `CaliCalc`
+- Launcher name: `CaliCalc`
 - Use the default values for other prompts
 
 ### Step 4: Update API Configuration

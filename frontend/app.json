@@ -1,25 +1,25 @@
 {
   "expo": {
-    "name": "RepX",
-    "slug": "RepX",
+    "name": "CaliCalc",
+    "slug": "calicalc",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "repx",
+    "scheme": "calicalc",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.repx.app",
+      "bundleIdentifier": "com.calicalc.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
-      "package": "com.repx.app",
+      "package": "com.calicalc.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#f0fdfa"
       },
       "edgeToEdgeEnabled": true,
       "permissions": [
@@ -39,9 +39,9 @@
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "imageWidth": 220,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#f0fdfa"
         }
       ],
       "expo-font"

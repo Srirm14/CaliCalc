@@ -102,7 +102,7 @@ export default function ProfileScreen() {
             </Text>
             
             <Text style={styles.emailText}>
-              {user?.name ? `${user.name}@repx.com` : 'organizer@repx.com'}
+              {user?.name ? `${user.name}@calicalc.app` : 'organizer@calicalc.app'}
             </Text>
           </View>
         </View>

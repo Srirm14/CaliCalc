@@ -1,11 +1,10 @@
 import React, { useEffect } from 'react';
-import { View, Text } from 'react-native';
+import { View, Text, Image } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { useIsDark } from '../stores/themeStore';
 import { useColors } from '../utils/colors';
 import { getFontFamily } from '../utils/fonts';
-import { Ionicons } from '@expo/vector-icons';
 import { useAuthStore } from '../stores/authStore';
 import { useEventTypesStore } from '../stores/eventTypesStore';
 
@@ -49,17 +48,23 @@ export default function SplashScreen() {
       <View className="flex-1 items-center justify-center px-8">
         {/* App Logo/Icon */}
         <View style={{
-          width: 96,
-          height: 96,
-          borderRadius: 24,
+          width: 104,
+          height: 104,
+          borderRadius: 26,
           alignItems: 'center',
           justifyContent: 'center',
           marginBottom: 32,
-          backgroundColor: colors['bg-primary'] + '30',
+          backgroundColor: colors['bg-primary'] + '18',
           borderWidth: 2,
           borderColor: colors['bg-primary'],
+          overflow: 'hidden',
         }}>
-          <Ionicons name="trophy" size={48} color={colors['bg-primary']} />
+          <Image
+            source={require('../assets/images/icon.png')}
+            style={{ width: 92, height: 92, borderRadius: 22 }}
+            resizeMode="cover"
+            accessibilityLabel="CaliCalc"
+          />
         </View>
 
         {/* App Name */}
@@ -71,7 +76,7 @@ export default function SplashScreen() {
           color: colors['text-primary'],
           letterSpacing: -1,
         }}>
-          RepX
+          CaliCalc
         </Text>
 
         {/* Tagline */}
@@ -82,7 +87,7 @@ export default function SplashScreen() {
           marginBottom: 48,
           color: colors['text-secondary']
         }}>
-          Fitness Competition Management
+          Calisthenics competition scoring
         </Text>
 
 

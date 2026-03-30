@@ -73,7 +73,7 @@ cd ..
 ### Step 3: Build IPA
 
 **Option A: Using Xcode (Easier)**
-1. Open `ios/RepX.xcworkspace` in Xcode
+1. Open `ios/CaliCalc.xcworkspace` in Xcode
 2. Select "Any iOS Device" as target
 3. Product → Archive
 4. Distribute App → Ad Hoc or Development
@@ -136,7 +136,7 @@ cd ios
 pod install
 
 # Open in Xcode
-open RepX.xcworkspace
+open CaliCalc.xcworkspace
 
 # Then use Xcode GUI to Archive and Export
 ```
@@ -259,6 +259,6 @@ npm run build:ios:local
 cd android && ./gradlew assembleRelease
 
 # Manual iOS build (in Xcode)
-open ios/RepX.xcworkspace
+open ios/CaliCalc.xcworkspace
 ```
 
