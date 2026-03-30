@@ -9,7 +9,8 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "build:web": "expo export --platform web",
+    "build:web": "expo export --platform web && node scripts/patch-web-favicon.js",
+    "favicon:generate": "sips -z 256 256 assets/images/icon.png --out public/favicon-256.png && npx png-to-ico public/favicon-256.png > public/favicon.ico && rm -f public/favicon-256.png && sips -z 48 48 assets/images/icon.png --out public/favicon.png && echo Done: public/favicon.ico + public/favicon.png",
     "prebuild": "expo prebuild --clean",
     "build:android": "eas build --platform android --profile preview",
     "build:ios": "eas build --platform ios --profile preview",
@@ -61,6 +62,7 @@
     "@types/react": "~19.1.10",
     "babel-plugin-transform-import-meta": "^2.3.3",
     "babel-preset-expo": "~54.0.0",
+    "png-to-ico": "^3.0.1",
     "tailwindcss": "^3.4.0",
     "typescript": "~5.9.2"
   },
